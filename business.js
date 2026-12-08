@@ -19,7 +19,7 @@ window.BUSINESS = {
   name: "Jeremy's Welding & Handyman",
   trade: "Welding & handyman",
   city: "the Salt Lake Valley",
-  headline: "Welded, fixed and built right. We come to you.",
+  headline: "Built right. We come to you.",
   intro: "Mobile welding, custom metal fabrication and handyman repairs for homes and businesses across the Salt Lake Valley. Free in-person estimates from a licensed Utah contractor.",
 
   // ---- Contact ----
@@ -146,8 +146,6 @@ window.BUSINESS = {
     founded: "2009",
     photo: "img/welder-at-work.jpg",
     photoAlt: "Welding in the shop",
-    teamTitle: "Who'll show up",
-    teamNote: "Jeremy does the work himself, start to finish.",
     intro: "A licensed welding and handyman business serving the Salt Lake Valley since 2009.",
     story: [
       "Jeremy started this business in 2009 as a one-man operation with a simple goal: do quality welding and repair work, and treat every customer right.",
@@ -159,9 +157,7 @@ window.BUSINESS = {
       { title: "Estimate in person", text: "He looks at the job, walks you through the plan and gives you a fair price before starting." },
       { title: "No job too small", text: "From a trailer frame to a sprinkler key extension, every job gets the same care." }
     ],
-    team: [
-      { name: "Jeremy L.", role: "Owner, welder and licensed contractor" }
-    ]
+    team: []
   },
 
   // ---- Common questions (Services page) ----
