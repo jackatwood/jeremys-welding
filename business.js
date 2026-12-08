@@ -19,7 +19,7 @@ window.BUSINESS = {
   name: "Jeremy's Welding & Handyman",
   trade: "Welding & handyman",
   city: "the Salt Lake Valley",
-  headline: "Built right.",
+  headline: "Welded, fixed and built right.",
   intro: "Mobile welding, custom metal fabrication and handyman repairs for homes and businesses across the Salt Lake Valley. Free in-person estimates from a licensed Utah contractor.",
 
   // ---- Contact ----
